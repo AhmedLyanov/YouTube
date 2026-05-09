@@ -5,7 +5,7 @@ import HeaderMenu from "./ui/header-menu"
 
 export const Header = () => {
   return (
-    <header className="flex items-center justify-between w-full h-14 px-4 ">
+    <header className="flex items-center justify-between w-full h-14 px-4 fixed ">
       <div className="flex gap-6">
         <HeaderMenu />
         <Logotype />
