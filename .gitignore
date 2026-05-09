@@ -1,0 +1,5 @@
+littlezero/node_modules
+server/node_modules
+server/logs
+server/.env
+server/uploads
