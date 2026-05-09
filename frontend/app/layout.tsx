@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import { Roboto } from "next/font/google";
-import {Header} from "@/src/widgets/header/header";
+
+import { Header } from "@/src/widgets/header/header";
+import { Sidebar } from "@/src/widgets/sidebar/";
+
 import "./globals.css";
 
 const roboto = Roboto({
@@ -24,8 +27,15 @@ export default function RootLayout({
       lang="en"
       className={`${roboto.variable} h-full antialiased`}
     >
-      <Header/>
-      <body>{children}</body>
+      <Header />
+      <body>
+        <div className="flex">
+          <Sidebar />
+          <main>
+            {children}
+          </main>
+        </div>
+      </body>
     </html>
   );
 }
