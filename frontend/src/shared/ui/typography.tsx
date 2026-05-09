@@ -75,7 +75,6 @@ export default function Typography({
   return (
     <Component
       className={cn(
-        "font-['Roboto']",
         variants[variant],
         weight && weights[weight],
         className

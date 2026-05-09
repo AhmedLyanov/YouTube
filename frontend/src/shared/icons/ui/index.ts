@@ -1,1 +1,1 @@
-export * from "./icons-sidebar";
+export * from "./sidebar-icons";

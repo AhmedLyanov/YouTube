@@ -8,9 +8,9 @@ import {
   ShortsIcon,
   SubscriptionsIcon,
   HistoryIcon
-} from "@/src/shared/icons/ui/icons-sidebar";
+} from "@/src/shared/icons/ui/sidebar-icons";
 
-import { NavItem } from "./nav-item";
+import { NavItem } from "./ui/nav-item";
 
 export const Sidebar = () => {
   const [activeItem, setActiveItem] = useState("home");
