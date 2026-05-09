@@ -46,7 +46,7 @@ const variants: Record<Variant, string> = {
     "text-[14px] leading-[20px] text-[#0F0F0F] font-normal",
 
   link:
-    "text-[14px] leading-[36px] text-[#065FD4] font-medium",
+    "text-[14px] leading-[20px] text-[#065FD4] font-medium",
 
   caption:
     "text-[12px] leading-[16px] text-[#606060] font-normal",

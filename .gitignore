@@ -1,3 +1,4 @@
+.DS_Store
 littlezero/node_modules
 server/node_modules
 server/logs

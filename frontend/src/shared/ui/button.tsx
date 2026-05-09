@@ -19,7 +19,7 @@ type Props = ButtonHTMLAttributes<HTMLButtonElement> & {
 
 const variants: Record<Variant, string> = {
   default:
-    "bg-black text-white hover:opacity-80 gap-4",
+    "text-white hover:opacity-80 gap-4",
 
   sidebar:
     "w-full justify-start hover:bg-[#E5E5E5] gap-6",
