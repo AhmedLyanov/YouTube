@@ -28,7 +28,7 @@ type Props = {
 
 const variants: Record<Variant, string> = {
   "video-title":
-    "text-[16px] leading-[20px] text-[#0F0F0F] font-normal",
+    "text-[16px] leading-[20px] text-[#0F0F0F] font-normal line-clamp-2",
 
   "video-meta":
     "text-[14px] leading-[20px] text-[#606060] font-normal",

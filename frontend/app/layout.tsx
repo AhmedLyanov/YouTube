@@ -27,14 +27,14 @@ export default function RootLayout({
       lang="en"
       className={`${roboto.variable} h-full antialiased`}
     >
-     <body>
-  <Header />
-  <Sidebar />
+      <body>
+        <Header />
+        <Sidebar />
 
-  <main className="pt-14 pl-64">
-    {children}
-  </main>
-</body>
+        <main className="pt-28 pl-64">          
+          {children}
+        </main>
+      </body>
     </html>
   );
 }
