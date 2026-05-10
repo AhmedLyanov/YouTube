@@ -21,12 +21,9 @@ const VideoFilters = () => {
     "Deep House",
   ];
   return (
-    <div className="flex items-center gap-2 overflow-x-auto overflow-hidden  scrollbar-hide">
+  <div className="flex items-center gap-2 overflow-x-auto overflow-y-hidden whitespace-nowrap scrollbar-hide">
       {filters.map((filter) => (
-        <Button
-          key={filter}
-          variant="chip"
-        >
+        <Button key={filter} variant="chip">
           {filter}
         </Button>
       ))}
