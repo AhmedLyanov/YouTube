@@ -14,6 +14,11 @@ const VideoFilters = () => {
     "Comedy",
     "Trucks",
     "Deep House",
+    "Inventions",
+    "Game shows",
+    "Comedy",
+    "Trucks",
+    "Deep House",
   ];
   return (
     <div className="flex items-center gap-2 overflow-x-auto overflow-hidden  scrollbar-hide">

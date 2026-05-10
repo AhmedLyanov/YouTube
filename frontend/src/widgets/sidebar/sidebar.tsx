@@ -108,7 +108,7 @@ export const Sidebar = () => {
   const [activeItem, setActiveItem] = useState("home");
 
   return (
-    <aside className="    
+    <div className="    
     fixed
     top-14
     left-0
@@ -198,6 +198,6 @@ export const Sidebar = () => {
           );
         })}
       </div>
-    </aside>
+    </div>
   );
 };

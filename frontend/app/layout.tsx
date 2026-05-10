@@ -29,11 +29,17 @@ export default function RootLayout({
     >
       <body>
         <Header />
-        <Sidebar />
+        <section className="flex">
 
-        <main className="pt-28 pl-64">          
-          {children}
-        </main>
+          <aside className="w-64 shrink-0">
+            <Sidebar />
+          </aside>
+
+          <main className="flex-1 pt-28">
+            {children}
+          </main>
+
+        </section>
       </body>
     </html>
   );
